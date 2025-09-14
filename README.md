@@ -1,2 +1,2 @@
-# data-analyst-portafolio
-portafolio de analisis de datos
+# portafolio de analisis de datos
+## Autor: Vania Yanhelli Cortés Sandoval
